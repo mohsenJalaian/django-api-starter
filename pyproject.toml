@@ -1,0 +1,10 @@
+[tool.ruff]
+line-length = 88
+target-version = "py314"
+exclude = [
+    "*/migrations/*",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "RUF"]
+ignore = ["RUF012", "F403"]

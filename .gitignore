@@ -1,0 +1,34 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Django
+db.sqlite3
+media/
+staticfiles/
+
+# IDE
+.idea/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment files
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+# Code quality tools
+.ruff_cache/
